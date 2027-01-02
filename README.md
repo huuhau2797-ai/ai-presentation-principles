@@ -1,12 +1,17 @@
 # AI Presentation Principles
 
-Presenting findings with sources, confidence and limits, right next to the claim.
+# Nobody reads your AI's report. Here's why.
+
+**Conclusion first, uncertainty next to the number — the cheat code for findings people actually use.**
+
+Agents bury the answer under process, hide uncertainty in footnotes, and present guesses with the same confidence as measurements. Readers learn to skim, then to ignore. The work was fine. The presentation killed it.
+
+Every principle here was written after a real task went wrong in a
+working personal AI system, and kept only if it changed later
+decisions. Battle-tested, not brainstormed. Nothing theoretical,
+nothing decorative.
 
 [Đọc bản tiếng Việt](README.vi.md)
-
-## Why this exists
-
-This comes from a working personal AI system, not from theory: each principle here was written after a real task went wrong, then kept only if it changed later decisions. The Vietnamese original is kept alongside so nothing is lost in translation.
 
 ## What's inside
 
@@ -17,16 +22,15 @@ Full content: [docs/principles.md](docs/principles.md).
 
 ## How to use it
 
-Read the sheet before the task, not after. Pick the principles that match your task, apply their checkpoints while working, and note which ones actually changed a decision — those are the ones worth keeping in your own system.
+Load the sheet before the task, not after. Apply its checkpoints
+while working. Keep the principles that actually changed a decision —
+those are the ones worth building your own system on.
 
-## Status
-
-First public edition, content filled and translated from the Vietnamese original. Topics: communication, uncertainty, llm, reporting.
+Say the answer first. Earn the right to explain.
 
 ## License
 
 MIT. See [LICENSE](LICENSE).
 
-## Acknowledgment
-
-These principles were distilled from published research and open-source projects, then rewritten and tested in our own system. The underlying ideas belong to their original authors; the wording, selection and arrangement here are ours.
+*Distilled from published research and open-source projects, rewritten
+and battle-tested in a working personal AI system.*
